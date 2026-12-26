@@ -7,11 +7,19 @@ I take a project from the first screen to the database behind it. Four of my pro
 ## Code to read
 
 - [AssureX Claim Engine](https://github.com/Saba1512006/assurex-claim-engine): Python, Flask and two machine learning models, with 295 automated tests. I led a team of four.
-- [Friends Guide Real Estate](https://github.com/Saba1512006/friends-guide-real-estate): Laravel, Filament and Livewire
 - [Hotel Management System](https://github.com/Saba1512006/hotel-management-system): MongoDB, Express, React and Node.js
 - [EduPredict](https://github.com/Saba1512006/EduPredict): Flask, React and scikit-learn
 - [Baby Shop Hub](https://github.com/Saba1512006/baby-shop-hub): Flutter and Firebase
 - [Institute of Fine Arts](https://github.com/Saba1512006/institute-of-fine-arts): ASP.NET Core MVC and SQL Server
+
+## Client work
+
+The code belongs to the clients and stays private. These pages show what was built.
+
+- [Friends Guide Real Estate](https://github.com/Saba1512006/friends-guide-real-estate): property platform for a Dubai agency
+- [Evening Desert Safari Deals](https://github.com/Saba1512006/evening-desert-safari-showcase): booking website for a safari operator
+- [Desert Dubai Tour](https://github.com/Saba1512006/desert-dubai-tour-showcase): booking website for a tour business
+- [Al Deafah](https://github.com/Saba1512006/al-deafah-showcase): rider app, driver app and admin panel, coming soon
 
 ## What I work with
 
