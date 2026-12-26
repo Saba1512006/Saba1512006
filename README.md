@@ -4,15 +4,6 @@ I take a project from the first screen to the database behind it. Four of my pro
 
 **[See my portfolio](https://sabasolves.com)** or **[tell me what you need](https://sabasolves.com/contact/)**. You can also write to [hello@sabasolves.com](mailto:hello@sabasolves.com).
 
-## Selected work
-
-<a href="https://sabasolves.com/projects/evening-desert-safari-deals/"><img src="assets/evening-desert-safari.webp" alt="Evening Desert Safari Deals: safari booking site for a Dubai operator, live" width="410"></a>
-<a href="https://sabasolves.com/projects/assurex-claim-engine/"><img src="assets/assurex.webp" alt="AssureX Claim Engine: AI that checks warranty claims, live" width="410"></a>
-<a href="https://sabasolves.com/projects/friends-guide-real-estate/"><img src="assets/friends-guide.webp" alt="Friends Guide Real Estate: property platform for a Dubai agency, live" width="410"></a>
-<a href="https://sabasolves.com/projects/desert-dubai-tour/"><img src="assets/desert-dubai-tour.webp" alt="Desert Dubai Tour: tours and attractions in one booking site, live" width="410"></a>
-<a href="https://sabasolves.com/projects/floribelle-knots/"><img src="assets/floribelle-knots.webp" alt="Floribelle Knots: crochet shop that orders through WhatsApp" width="410"></a>
-<a href="https://sabasolves.com/projects/edupredict/"><img src="assets/edupredict.webp" alt="EduPredict: finds students at risk of falling behind" width="410"></a>
-
 ## Code to read
 
 - [AssureX Claim Engine](https://github.com/Saba1512006/assurex-claim-engine): Python, Flask and two machine learning models, with 295 automated tests. I led a team of four.
