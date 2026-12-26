@@ -19,6 +19,7 @@ The code belongs to the clients and stays private. These pages show what was bui
 - [Friends Guide Real Estate](https://github.com/Saba1512006/friends-guide-real-estate): property platform for a Dubai agency
 - [Evening Desert Safari Deals](https://github.com/Saba1512006/evening-desert-safari-showcase): booking website for a safari operator
 - [Desert Dubai Tour](https://github.com/Saba1512006/desert-dubai-tour-showcase): booking website for a tour business
+- [Zurra Studio](https://github.com/Saba1512006/zurra-studio): Shopify theme for a Pakistani clothing brand
 - [Al Deafah](https://github.com/Saba1512006/al-deafah-showcase): rider app, driver app and admin panel, coming soon
 
 ## What I work with
