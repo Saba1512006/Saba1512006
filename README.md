@@ -4,23 +4,27 @@ I take a project from the first screen to the database behind it. Four of my pro
 
 **[See my portfolio](https://sabasolves.com)** or **[tell me what you need](https://sabasolves.com/contact/)**. You can also write to [hello@sabasolves.com](mailto:hello@sabasolves.com).
 
-## Code to read
-
-- [AssureX Claim Engine](https://github.com/Saba1512006/assurex-claim-engine): Python, Flask and two machine learning models, with 295 automated tests. I led a team of four.
-- [Hotel Management System](https://github.com/Saba1512006/hotel-management-system): MongoDB, Express, React and Node.js
-- [EduPredict](https://github.com/Saba1512006/EduPredict): Flask, React and scikit-learn
-- [Baby Shop Hub](https://github.com/Saba1512006/baby-shop-hub): Flutter and Firebase
-- [Institute of Fine Arts](https://github.com/Saba1512006/institute-of-fine-arts): ASP.NET Core MVC and SQL Server
-
 ## Client work
 
-The code belongs to the clients and stays private. These pages show what was built.
+| Project | What it is | Built with | Live |
+|---|---|---|---|
+| [Friends Guide Real Estate](https://github.com/Saba1512006/friends-guide-real-estate) | Property platform for a Dubai agency | Laravel, Filament, Livewire | [Visit](https://friendsguiderealestate.com) |
+| [Evening Desert Safari Deals](https://github.com/Saba1512006/evening-desert-safari-showcase) | Booking website for a safari operator | Next.js | [Visit](https://eveningdesertsafarideals.com) |
+| [Desert Dubai Tour](https://github.com/Saba1512006/desert-dubai-tour-showcase) | Booking website for a tour business | PHP, MySQL | [Visit](https://desertdubaitour.com) |
+| [Al Deafah](https://github.com/Saba1512006/al-deafah-showcase) | Rider app, driver app and admin panel | React Native, Next.js, Fastify | Coming soon |
+| [Zurra Studio](https://github.com/Saba1512006/zurra-studio) | Theme for a Pakistani clothing brand | Shopify, Liquid | Shop closed |
 
-- [Friends Guide Real Estate](https://github.com/Saba1512006/friends-guide-real-estate): property platform for a Dubai agency
-- [Evening Desert Safari Deals](https://github.com/Saba1512006/evening-desert-safari-showcase): booking website for a safari operator
-- [Desert Dubai Tour](https://github.com/Saba1512006/desert-dubai-tour-showcase): booking website for a tour business
-- [Zurra Studio](https://github.com/Saba1512006/zurra-studio): Shopify theme for a Pakistani clothing brand
-- [Al Deafah](https://github.com/Saba1512006/al-deafah-showcase): rider app, driver app and admin panel, coming soon
+The code of client projects stays private. The pages above show what was built.
+
+## Code to read
+
+| Project | What it is | Built with |
+|---|---|---|
+| [AssureX Claim Engine](https://github.com/Saba1512006/assurex-claim-engine) | Checks warranty claims with two models and a rule engine. 295 automated tests, team of four, which I led. [Try it](https://assurex.pythonanywhere.com) | Python, Flask, scikit-learn |
+| [Hotel Management System](https://github.com/Saba1512006/hotel-management-system) | Booking, billing and housekeeping, with a dashboard for each role | MongoDB, Express, React, Node.js |
+| [EduPredict](https://github.com/Saba1512006/EduPredict) | Finds students at risk of falling behind | Flask, React, scikit-learn |
+| [Baby Shop Hub](https://github.com/Saba1512006/baby-shop-hub) | Shopping app for baby products | Flutter, Firebase |
+| [Institute of Fine Arts](https://github.com/Saba1512006/institute-of-fine-arts) | Competitions, exhibitions and awards of an art institute | ASP.NET Core MVC, SQL Server |
 
 ## What I work with
 
